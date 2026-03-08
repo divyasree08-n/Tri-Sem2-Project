@@ -1,0 +1,177 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f4f8;
+}
+
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+/* Top card */
+
+/* ===== MAIN WRAPPER ===== */
+.weather-widget {
+  display: flex;
+  gap: 20px;
+  font-family: Arial, sans-serif;
+  max-width: 750px;
+}
+
+/* ===== LEFT CARD ===== */
+.weather-left {
+  flex: 1;
+  color: white;
+  padding: 25px;
+  border-radius: 20px;
+  background: linear-gradient(180deg, #7fd3c9, #5b7cfa);
+  position: relative;
+  overflow: hidden;
+}
+
+.weather-date h3 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.weather-date p {
+  margin: 4px 0;
+  opacity: 0.9;
+}
+
+.location {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.weather-main {
+  margin-top: 60px;
+}
+
+.sun-icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.temperature {
+  font-size: 56px;
+  font-weight: bold;
+}
+
+.condition {
+  font-size: 18px;
+  opacity: 0.95;
+}
+
+/* ===== RIGHT CARD ===== */
+.weather-right {
+  flex: 1;
+  background: #1f2633;
+  color: white;
+  padding: 25px;
+  border-radius: 20px;
+}
+
+/* stats */
+.weather-stats div {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.weather-stats span {
+  color: #9aa4b2;
+}
+
+/* days */
+.weather-days {
+  display: flex;
+  justify-content: space-between;
+  margin: 25px 0;
+}
+
+.day {
+  text-align: center;
+  opacity: 0.7;
+}
+
+.day.active {
+  background: white;
+  color: #333;
+  padding: 10px 12px;
+  border-radius: 12px;
+  opacity: 1;
+}
+
+.day .icon {
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+/* button */
+.change-location {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(90deg, #5fd0c6, #5b7cfa);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.change-location:hover {
+  transform: translateY(-2px);
+}
+
+/* Section */
+
+.section-title {
+  margin: 25px 0 15px;
+  color: #333;
+}
+
+/* Cards grid */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 15px;
+}
+
+/* Room card */
+
+.room-card {
+  background: white;
+  border-radius: 12px;
+  padding: 18px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  transition: 0.25s;
+}
+
+.room-card:hover {
+  transform: translateY(-6px);
+}
+
+.room-icon {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.room-name {
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.room-temp {
+  font-size: 20px;
+  color: #5b8cff;
+  font-weight: bold;
+}

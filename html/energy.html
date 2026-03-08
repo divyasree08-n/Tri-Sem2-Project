@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Energy - SmartHome</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/home.css">
+</head>
+<body>
+     <!-- SAME PERFECT SIDEBAR -->̥
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2>🏠 SmartHome</h2>̥
+            <button class="sidebar-close" id="sidebarClose">×</button>̥
+        </div>
+        <ul class="nav-list">
+            <li><a href="../html/home.html" class="nav-link active">📊 Dashboard</a></li>
+            <li><a href="../html/devices.html" class="nav-link">📱 Devices</a></li>
+            <li><a href="../html/ambience.html" class="nav-link">🎨 Ambiance</a></li>
+            <li><a href="../html/energy.html" class="nav-link">⚡ Energy</a></li>
+            <li><a href="../html/security.html" class="nav-link">🔒 Security</a></li>
+            <li><a href="../html/settings.html" class="nav-link">⚙️ Settings</a></li>
+        </ul>
+    </nav>̥
+
+    <main class="main-content">
+        <!-- SAME PERFECT HEADER -->
+        <header class="header">
+            <div class="header-left">
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span><span></span><span></span>
+                </button>
+                <h1 class="page-title">Energy</h1>
+            </div>
+            <div class="header-right">
+                <span class="status-badge" id="backendStatus">Backend: Connecting...</span>
+                <div class="user-avatar">AD</div>
+            </div>
+        </header>
+
+        <!-- ENERGY DASHBOARD -->
+        <section class="energy-section">
+            <div class="section-header">
+                <div class="header-info">
+                    <h1>Energy Usage</h1>
+                    <div class="energy-stats" id="todayStats">Loading...</div>
+                </div>
+                <div class="energy-controls">
+                    <button class="period-btn active" data-period="day">Today</button>
+                    <button class="period-btn" data-period="week">Week</button>
+                    <button class="period-btn" data-period="month">Month</button>
+                </div>
+            </div>
+
+            <!-- ENERGY METRICS -->
+            <div class="energy-metrics">
+                <div class="metric-card">
+                    <div class="metric-value" id="todayUsage">0 kWh</div>
+                    <div class="metric-label">Today</div>
+                    <div class="metric-trend positive" id="todayTrend">+2.4%</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value" id="totalCost">$0.00</div>
+                    <div class="metric-label">This Month</div>
+                    <div class="metric-trend negative" id="costTrend">-12%</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value" id="peakTime">--:--</div>
+                    <div class="metric-label">Peak Usage</div>
+                    <div class="metric-trend positive" id="peakTrend">14:30</div>
+                </div>
+            </div>
+
+
+            
+
+            <!-- ENERGY TIPS -->
+            <div class="energy-tips">
+                <h3>💡 Energy Saving Tips</h3>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <div class="tip-icon">🌡️</div>
+                        <div class="tip-content">
+                            <h4>Set AC to 24°C</h4>
+                            <p>Saves 6% energy per degree</p>
+                        </div>
+                    </div>
+                    <div class="tip-card">
+                        <div class="tip-icon">💡</div>
+                        <div class="tip-content">
+                            <h4>LED Bulbs</h4>
+                            <p>75% less energy than regular</p>
+                        </div>
+                    </div>
+                    <div class="tip-card">
+                        <div class="tip-icon">🔌</div>
+                        <div class="tip-content">
+                            <h4>Unplug Standby</h4>
+                            <p>Saves $50/year on phantom load</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+<script src="../java script/common.js"></script>
+<script src="../java script/energy.js"></script>
+</body>
+</html>

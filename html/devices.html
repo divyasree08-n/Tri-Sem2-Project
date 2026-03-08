@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devices - SmartHome</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/devices.css">
+</head>
+<body>
+    <!-- FIXED SIDEBAR - No Glitch -->
+     <!-- SAME PERFECT SIDEBAR -->̥
+    <nav class="sidebar" id="sidebar">̥
+        <div class="sidebar-header">
+            <h2>🏠 SmartHome</h2>̥
+            <button class="sidebar-close" id="sidebarClose">×</button>
+        </div>
+        <ul class="nav-list">
+            <li><a href="../html/home.html" class="nav-link active">📊 Dashboard</a></li>
+            <li><a href="../html/devices.html" class="nav-link">📱 Devices</a></li>
+            <li><a href="../html/ambience.html" class="nav-link">🎨 Ambiance</a></li>
+            <li><a href="../html/energy.html" class="nav-link">⚡ Energy</a></li>
+            <li><a href="../html/security.html" class="nav-link">🔒 Security</a></li>
+            <li><a href="../html/settings.html" class="nav-link">⚙️ Settings</a></li>
+        </ul>
+    </nav>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+        <!-- FIXED HEADER -->
+        <header class="header">
+            <div class="header-left">
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <h1 class="page-title">Devices</h1>
+            </div>
+            <div class="header-right">
+                <span class="status-badge" id="backendStatus">Backend: Connecting...</span>
+                <div class="user-avatar">AD</div>
+            </div>
+        </header>
+
+        <!-- CLEAN DEVICES SECTION -->̥
+        <section class="devices-section">
+            <div class="section-header">
+                <div class="header-info">
+                    <h1>All Devices</h1>
+                    <div class="device-stats" id="deviceCount">10 of 26 online</div>
+                </div>
+                <button class="btn-primary" id="addDeviceBtn">
+                    <span>➕</span> Add Device
+                </button>
+            </div>
+
+            <!-- CLEAN FILTERS -->
+            <div class="filters-container">
+                <div class="filter-group">
+                    <label>Room</label>
+                    <select id="roomFilter">
+                        <option value="">All Rooms</option>
+                        <option value="Living Room">Living Room</option>
+                        <option value="Kitchen">Kitchen</option>
+                        <option value="Bedroom">Bedroom</option>
+                        <option value="Entrance">Entrance</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Status</label>
+                    <select id="statusFilter">
+                        <option value="">All Status</option>
+                        <option value="ON">ON</option>
+                        <option value="OFF">OFF</option>
+                    </select>
+                </div>
+            </div>
+<!-- QUICK CONTROLS FROM OLD FILE -->
+<!-- QUICK CONTROLS - FIXED -->
+<section class="quick-controls-section">
+    <div class="section-header">
+        <h2>Quick Controls</h2>
+    </div>
+    <div class="quick-controls-grid">
+        <!-- AC -->
+        <div class="quick-card" data-device="ac">
+            <div class="quick-icon">❄️</div>
+            <h3>Air Conditioner</h3>
+            <div class="quick-status off" id="acStatus">OFF</div>
+            <button class="quick-toggle">Toggle</button>
+        </div>
+
+        <!-- Fridge -->
+        <div class="quick-card" data-device="fridge">
+            <div class="quick-icon">🧊</div>
+            <h3>Fridge</h3>
+            <div class="quick-status on" id="fridgeStatus">ON</div>
+            <button class="quick-toggle">Toggle</button>
+        </div>
+
+        <!-- TV -->
+        <div class="quick-card" data-device="tv">
+            <div class="quick-icon">📺</div>
+            <h3>Television</h3>
+            <div class="quick-status off" id="tvStatus">OFF</div>
+            <button class="quick-toggle">Toggle</button>
+        </div>
+
+        <!-- Fan -->
+        <div class="quick-card" data-device="fan">
+            <div class="quick-icon">🌀</div>
+            <h3>Fan</h3>
+            <div class="quick-status off" id="fanStatus">OFF</div>
+            <button class="quick-toggle">Toggle</button>
+        </div>
+
+        <!-- Curtains -->
+        <div class="quick-card" data-device="curtains">
+            <div class="quick-icon">🎚️</div>
+            <h3>Curtains</h3>
+            <div class="quick-status closed" id="curtainStatus">CLOSED</div>
+            <button class="quick-toggle">Toggle</button>
+        </div>
+    </div>
+</section>
+
+
+            <!-- PERFECT DEVICES GRID -->
+            <div class="devices-grid" id="devicesGrid">
+                <div class="empty-state">
+                    <div class="empty-icon">📱</div>
+                    <h3>No Devices</h3>
+                    <p>Add your first device to get started</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CLEAN MODAL -->
+        <div class="modal-overlay" id="addDeviceModal">
+            <div class="modal-card">
+                <div class="modal-header">
+                    <h3>Add New Device</h3>
+                    <button class="modal-close" id="modalClose">×</button>
+                </div>
+                <div class="modal-body">
+                    <div class="form-group">
+                        <label>Device Name</label>
+                        <input type="text" id="deviceName" placeholder="e.g. Hall Light">
+                    </div>
+                    <div class="form-group">̥
+                        <label>Device Type</label>
+                        <select id="deviceType">
+                            <option value="light">💡 Light</option>
+                            <option value="fan">🌀 Fan</option>
+                            <option value="ac">❄️ AC</option>
+                            <option value="camera">📹 Camera</option>
+                            <option value="tv">📺 TV</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Room</label>
+                        <input type="text" id="deviceRoom" placeholder="e.g. Living Room">
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn-secondary" id="cancelDevice">Cancel</button>
+                    <button class="btn-primary" id="saveDevice">Add Device</button>
+                </div>
+            </div>
+        </div>
+    </main>
+<script src="../java script/common.js"></script> 
+<script src="../java script/devices.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security - SmartHome</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/security.css">̥
+    <link rel="stylesheet" href="../css/home.css">̥̥
+</head>
+<body>
+    <!-- FIXED SIDEBAR -->
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2>🏠 SmartHome</h2>
+            <button class="sidebar-close" id="sidebarClose">×</button>̥
+        </div>
+        <ul class="nav-list">
+            <li><a href="../html/home.html" class="nav-link">📊 Dashboard</a></li>
+            <li><a href="../html/devices.html" class="nav-link">📱 Devices</a></li>
+            <li><a href="../html/scene.html" class="nav-link">🎭 Scenes</a></li>
+            <li><a href="../html/energy.html" class="nav-link">⚡ Energy</a></li>
+            <li><a href="../html/security.html" class="nav-link active">🔒 Security</a></li>
+            <li><a href="../html/settings.html" class="nav-link">⚙️ Settings</a></li>
+        </ul>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+        <!-- FIXED HEADER -->
+        <header class="header">
+            <div class="header-left">
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span><span></span><span></span>
+                </button>
+                <h1 class="page-title">Security</h1>
+            </div>
+            <div class="header-right">
+                <span class="status-badge" id="securityStatus">System: ARMED</span>
+                <div class="user-avatar">AD</div>
+            </div>
+        </header>
+
+        <!-- SECURITY DASHBOARD -->
+        <section class="security-section">
+            <!-- Security Status Cards -->
+            <div class="status-grid">
+                <div class="status-card armed">
+                    <div class="status-icon">🔒</div>
+                    <h3>System Status</h3>
+                    <div class="status-value" id="systemStatus">ARMED</div>
+                    <div class="status-indicator active"></div>
+                </div>
+                <div class="status-card">
+                    <div class="status-icon">🚪</div>
+                    <h3>Doors</h3>
+                    <div class="status-value">2 OPEN</div>
+                    <div class="status-indicator warning"></div>
+                </div>
+                <div class="status-card">
+                    <div class="status-icon">🪟</div>
+                    <h3>Windows</h3>
+                    <div class="status-value">ALL SECURE</div>
+                    <div class="status-indicator success"></div>
+                </div>
+                <div class="status-card">
+                    <div class="status-icon">👥</div>
+                    <h3>Motion</h3>
+                    <div class="status-value" id="motionStatus">NO ACTIVITY</div>
+                    <div class="status-indicator idle"></div>
+                </div>
+            </div>
+
+            <div class="security-row">
+                <!-- ARM/DISARM PANEL -->
+                <div class="security-card arm-panel">
+                    <h3 class="card-title">Control Panel</h3>
+                    <div class="arm-buttons">
+                        <button class="arm-btn active" id="armHome">🏠 Home</button>
+                        <button class="arm-btn" id="armAway">🚪 Away</button>
+                        <button class="arm-btn danger" id="disarmBtn">🔓 Disarm</button>
+                    </div>
+                    <div class="pin-entry">
+                        <input type="password" id="disarmPin" placeholder="• • • •" maxlength="4">
+                        <button class="btn-primary" id="enterPin">Enter PIN</button>
+                    </div>
+                </div>
+
+                <!-- LIVE CAMERAS -->
+                <div class="security-card cameras-panel">
+                    <h3 class="card-title">Live Cameras <span class="camera-count">(3)</span></h3>
+                    <div class="camera-grid">
+                        <div class="camera-feed">
+                            <div class="feed-placeholder">
+                                <span class="camera-icon">📹</span>
+                                <div>Front Door</div>
+                            </div>
+                        </div>
+                        <div class="camera-feed">
+                            <div class="feed-placeholder">
+                                <span class="camera-icon">📹</span>
+                                <div>Backyard</div>
+                            </div>
+                        </div>
+                        <div class="camera-feed">
+                            <div class="feed-placeholder">
+                                <span class="camera-icon">📹</span>
+                                <div>Garage</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RECENT EVENTS -->
+            <div class="security-card events-panel">
+                <h3 class="card-title">Recent Events</h3>
+                <div class="events-list">
+                    <div class="event-item warning">
+                        <span class="event-time">2 min ago</span>
+                        <span class="event-icon">🚪</span>
+                        <span>Front Door Opened</span>
+                    </div>
+                    <div class="event-item success">
+                        <span class="event-time">5 min ago</span>
+                        <span class="event-icon">👤</span>
+                        <span>Motion detected - Living Room</span>
+                    </div>
+                    <div class="event-item">
+                        <span class="event-time">12 min ago</span>
+                        <span class="event-icon">🪟</span>
+                        <span>Window sensor armed</span>
+                    </div>
+                    <div class="event-item danger">
+                        <span class="event-time">1 hr ago</span>
+                        <span class="event-icon">🚨</span>
+                        <span>Security system armed</span>
+                    </div>
+                </div>
+            </div>
+            
+        </section>
+    </main>
+
+    <script src="../java script/common.js"></script>
+    <script src="../java script/security.js"></script>
+</body>
+</html>

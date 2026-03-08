@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - SmartHome</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/home.css">̥̥̥
+</head>
+<body>
+    <!-- SAME PERFECT SIDEBAR -->̥
+    <nav class="sidebar" id="sidebar">̥̥
+        <div class="sidebar-header">
+            <h2>🏠 SmartHome</h2>̥
+            <button class="sidebar-close" id="sidebarClose">×</button>̥
+        </div>
+        <ul class="nav-list">̥
+            <li><a href="../html/home.html" class="nav-link active">📊 Dashboard</a></li>
+            <li><a href="../html/devices.html" class="nav-link">📱 Devices</a></li>
+            <li><a href="../html/ambience.html" class="nav-link">🎨 Ambiance</a></li>
+            <li><a href="../html/energy.html" class="nav-link">⚡ Energy</a></li>
+            <li><a href="../html/security.html" class="nav-link">🔒 Security</a></li>
+            <li><a href="../html/settings.html" class="nav-link">⚙️ Settings</a></li>
+        </ul>
+    </nav>̥
+
+    <main class="main-content">
+        <!-- SAME PERFECT HEADER -->
+        <header class="header">
+            <div class="header-left">
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span><span></span><span></span>
+                </button>
+                <h1 class="page-title">Dashboard</h1>
+            </div>
+            <div class="header-right">
+                <span class="status-badge" id="backendStatus">Backend: Connecting...</span>
+                <div class="user-avatar">AD</div>
+            </div>
+        </header>
+        <br><br>
+        <!-- MAIN DASHBOARD -->
+̥        <section class="dashboard-section">̥
+            <!-- QUICK STATS -->
+            <div class="stats-grid">
+                <div class="stat-card active-devices">
+                    <div class="stat-icon">📱</div>
+                    <div class="stat-info">
+                        <div class="stat-value" id="activeDevices">3</div>
+                        <div class="stat-label">Active Devices</div>
+                    </div>
+                </div>
+                <div class="stat-card energy">
+                    <div class="stat-icon">⚡</div>
+                    <div class="stat-info">
+                        <div class="stat-value" id="energyUsage">1.4 kWh</div>
+                        <div class="stat-label">Today Usage</div>
+                    </div>
+                </div>
+                <div class="stat-card security">
+                    <div class="stat-icon">🔒</div>
+                    <div class="stat-info">
+                        <div class="stat-value" id="securityStatus">SAFE</div>
+                        <div class="stat-label">Security</div>
+                    </div>
+                </div>
+                <div class="stat-card scenes">
+                    <div class="stat-icon">🎨</div>
+                    <div class="stat-info">
+                        <div class="stat-value" id="activeScenes">2</div>
+                        <div class="stat-label">Active Scenes</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-row">
+                <!-- QUICK CONTROLS -->
+                <div class="quick-controls-card">
+                    <h3>Quick Controls</h3>
+                    <div class="control-buttons">
+                        <button class="control-btn" data-action="all-on">
+                            <span class="btn-icon">☀️</span>
+                            All ON
+                        </button>
+                        <button class="control-btn" data-action="all-off">
+                            <span class="btn-icon">🌙</span>
+                            All OFF
+                        </button>
+                        <button class="control-btn primary" id="addDeviceQuick">
+                            <span class="btn-icon">➕</span>
+                            Add Device
+                        </button>
+                    </div>
+                </div>
+
+                <!-- LIVE DEVICES -->
+                <div class="live-devices-card">
+                    <h3>Live Devices</h3>
+                    <div class="devices-scroll" id="liveDevices">
+                        <div class="loading">Loading...</div>
+                    </div>
+                </div>
+            </div>
+
+            ̥<!-- ENERGY CHART -->
+           <!--  <div class="dashboard-row">
+                <div class="chart-card full-width">
+                    <h3>Energy Usage Today</h3>
+                    <canvas id="dashboardChart" width="800" height="300"></canvas>
+                </div>
+            </div>-->
+
+            <!-- RECENT ACTIVITY -->
+            <div class="activity-card">
+                <h3>Recent Activity</h3>
+                <div class="activity-list" id="dashboardActivity">
+                    <div class="activity-item">
+                        <div class="activity-icon safe">✅</div>
+                        <div class="activity-content">
+                            <div class="activity-message">Living Room Light turned ON</div>
+                            <div class="activity-time">2 min ago</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+<script src="../java script/common.js"></script>
+<script src="../java script/home.js"></script>
+</body>
+</html>

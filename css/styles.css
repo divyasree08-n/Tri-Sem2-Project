@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #e7c8a5;
+}
+
+.page-title {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.hero {
+    width: 90%;
+    margin: auto;
+    background: #f6f1ec;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* NAVBAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: bold;
+    color: #e07a4f;
+    font-size: 20px;
+}
+
+.logo span {
+    margin-left: 5px;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #e07a4f;
+}
+
+.search-box {
+    display: flex;
+    background: #fff;
+    border-radius: 20px;
+    padding: 5px 10px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+}
+
+.search-box button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+/* HERO CONTENT */
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+.left {
+    width: 50%;
+}
+
+.tag {
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.left h1 {
+    font-size: 48px;
+    color: #c76b4a;
+    margin-bottom: 20px;
+}
+
+.desc {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.buttons .btn {
+    padding: 12px 22px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.primary {
+    background: #c76b4a;
+    color: white;
+}
+
+.secondary {
+    background: #f3a683;
+    color: white;
+}
+
+/* RIGHT SIDE */
+
+.right {
+    width: 45%;
+    position: relative;
+}
+
+.right img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.date-box {
+    position: absolute;
+    bottom: 20px;
+    left: -40px;
+    background: rgba(199,107,74,0.85);
+    color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* FOOTER */
+
+.footer {
+    margin-top: 30px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+    color: #777;
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Smart Home Dashboard</title>
+  <link rel="stylesheet" href="../css/temperature.css" />
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Top Card -->
+̥<div class="weather-widget">
+
+  <!-- LEFT CARD -->
+  <div class="weather-left">
+    <div class="weather-date">
+      <h3>Tuesday</h3>
+      <p>15 Jan 2019</p>
+      <span class="location">📍 Paris, FR</span>
+    </div>
+
+    <div class="weather-main">
+      <div class="sun-icon">☀️</div>
+      <div class="temperature">29°C</div>
+      <div class="condition">Sunny</div>
+    </div>
+  </div>
+
+  <!-- RIGHT CARD -->
+  <div class="weather-right">
+
+    <div class="weather-stats">
+      <div><span>PRECIPITATION</span><b>0%</b></div>
+      <div><span>HUMIDITY</span><b>34%</b></div>
+      <div><span>WIND</span><b>0 km/h</b></div>
+    </div>
+
+    <div class="weather-days">
+      <div class="day active">
+        <div class="icon">☀️</div>
+        <div>Tue</div>
+        <b>29°C</b>
+      </div>
+      <div class="day">
+        <div class="icon">☁️</div>
+        <div>Wed</div>
+        <b>21°C</b>
+      </div>
+      <div class="day">
+        <div class="icon">🌧️</div>
+        <div>Thu</div>
+        <b>08°C</b>̥
+      </div>
+      <div class="day">
+        <div class="icon">🌧️</div>
+        <div>Fry</div>
+        <b>19°C</b>
+      </div>
+    </div>
+
+    <button class="change-location">📍 Change location</button>
+
+  </div>
+
+</div>
+
+  <h2 class="section-title">Rooms</h2>
+
+  <div class="cards" id="roomCards">
+    <!-- JS will insert cards -->
+  </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="../java script/temperature.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1fa3a8, #c7e0e8);
+}
+
+/* Login Box */
+.login-container {
+    width: 320px;
+    padding: 70px 25px 25px; /* extra top space for avatar */
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255,255,255,0.6);
+    backdrop-filter: blur(10px);
+    text-align: center;
+    position: relative;
+    border-radius: 8px;
+}
+
+/* Avatar Circle */
+.avatar {
+    width: 70px;
+    height: 70px;
+    background: #1fa3a8;
+    border-radius: 50%;
+    position: absolute;
+    top: -35px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 30px;
+}
+
+/* Input Box */
+.input-box {
+    position: relative;
+    margin: 20px 0;
+}
+
+/* Input Field */
+.input-box input {
+    width: 100%;
+    padding: 10px 10px 10px 40px;
+    border: none;
+    outline: none;
+    background: #eee;
+    border-radius: 4px;
+}
+
+/* Icon inside input */
+.icon {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* Remember + Forgot */
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    margin: 15px 0 20px;
+}
+
+/* Link */
+.options a {
+    text-decoration: none;
+    color: #1fa3a8;
+}
+
+/* Login Button */
+.login-btn {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background: #1fa3a8;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    border-radius: 4px;
+}
+
+/* Hover */
+.login-btn:hover {
+    background: #168c90;
+}

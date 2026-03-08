@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0b0f4f, #1a237e);
+  color: white;
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 60px;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo .box {
+  width: 14px;
+  height: 14px;
+  border: 2px solid #00e5ff;
+  display: inline-block;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 35px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #00e5ff;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 60px;
+  flex-wrap: wrap;
+}
+
+.hero-left img {
+  width: 450px;
+  max-width: 100%;
+  filter: drop-shadow(0 0 20px rgba(0,229,255,0.5));
+}
+
+.hero-right {
+  max-width: 450px;
+}
+
+.hero-right h1 {
+  font-size: 48px;
+  line-height: 1.2;
+}
+
+.hero-right h1 span {
+  color: #00e5ff;
+  font-weight: bold;
+}
+
+.hero-right p {
+  margin: 20px 0;
+  color: #cfd8dc;
+  font-size: 14px;
+}
+
+.hero-right button {
+  padding: 12px 26px;
+  background: transparent;
+  border: 2px solid #00e5ff;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.hero-right button:hover {
+  background: #00e5ff;
+  color: #0b0f4f;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-right {
+    margin-top: 30px;
+  }
+
+  .navbar {
+    padding: 20px 30px;
+  }
+}

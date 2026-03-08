@@ -1,0 +1,121 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#f4f6f9;
+}
+
+/* Navbar */
+.navbar{
+  background:#1fa3a8;
+  color:white;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:14px 40px;
+}
+
+.logo{
+  font-size:22px;
+  font-weight:bold;
+}
+
+.logo span{
+  color:#ffb347;
+}
+
+nav a{
+  color:white;
+  margin:0 15px;
+  text-decoration:none;
+}
+
+.nav-right{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.nav-right button{
+  padding:6px 12px;
+  border:none;
+  cursor:pointer;
+  border-radius:4px;
+}
+
+.support{
+  background:transparent;
+  color:white;
+  border:1px solid white;
+}
+
+.logout-btn{
+  background:#e74c3c;
+  color:white;
+}
+
+/* DASHBOARD GRID */
+.container{
+  width:90%;
+  margin:40px auto;
+
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:30px;
+}
+
+/* CARDS */
+.card{
+  background:white;
+  padding:30px;
+  text-align:center;
+  border-radius:12px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+  transition:0.3s;
+  cursor:pointer;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+}
+
+/* ICON */
+.card img{
+  width:90px;
+  height:90px;
+  margin-bottom:15px;
+}
+
+/* TEXT */
+.card p{
+  font-size:14px;
+  margin-bottom:15px;
+  color:#555;
+}
+
+/* BUTTON */
+.card button{
+  background:#1fa3a8;
+  color:white;
+  border:none;
+  padding:10px 18px;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width:900px){
+  .container{
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+@media (max-width:600px){
+  .container{
+    grid-template-columns:1fr;
+  }
+}

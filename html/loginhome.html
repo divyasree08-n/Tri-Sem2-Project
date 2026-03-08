@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Home Dashboard</title>
+  <link rel="stylesheet" href="../css/loginhome.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">SMART<span>HOME</span></div>̥
+
+    <nav>
+      <a href="../html/loginhome.html">🏠 Home</a>̥
+      
+      
+    </nav>
+
+    <div class="nav-right">
+      <span class="email">user@smarthome.com</span>
+      <button class="support">Support</button>
+      <a href="../html/login.html">
+    <button class="logout-btn" >Logout</button>
+</a>
+    </div>
+  </header>
+̥
+  <!-- Dashboard -->
+  <main class="container">
+    <div class="card" onclick="openPage('smartlight')">
+      <img src="https://cdn-icons-png.flaticon.com/512/3076/3076129.png">
+      <p>Control all your smart lights</p>
+      <button>Lights</button>
+    </div>̥
+
+    <div class="card" onclick="openPage('security')">
+      <img src="https://cdn-icons-png.flaticon.com/512/3064/3064197.png">
+      <p>Monitor your home security system</p>
+      <button>Security</button>
+    </div>
+
+    <div class="card" onclick="openPage('temperature')">
+      <img src="https://cdn-icons-png.flaticon.com/512/869/869869.png">
+      <p>Manage temperature and climate</p>
+      <button>Climate</button>
+    </div>
+
+    <div class="card" onclick="openPage('appliances')">
+      <img src="https://cdn-icons-png.flaticon.com/512/1048/1048941.png">
+      <p>Control smart appliances</p>
+      <button>Appliances</button>
+    </div>
+
+    <div class="card" onclick="openPage('energy')">
+      <img src="https://cdn-icons-png.flaticon.com/512/190/190411.png">
+      <p>Track your energy usage</p>
+      <button>Energy</button>
+    </div>
+
+    <div class="card" onclick="openPage('support')">
+      <img src="https://cdn-icons-png.flaticon.com/512/3059/3059518.png">
+      <p>Need help? Contact support</p>
+      <button>Help & Support</button>
+    </div>
+
+  </main>
+
+
+
+  <script src="/java script/loginhome.js"></script>
+</body>
+</html>

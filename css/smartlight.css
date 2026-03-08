@@ -1,0 +1,47 @@
+body{
+font-family:Arial;
+background:#f1f3f6;
+margin:0;
+text-align:center;
+}
+
+.title{
+margin-top:30px;
+color:#333;
+}
+
+.container{
+width:800px;
+margin:40px auto;
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:30px;
+}
+
+.room-card{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,0.15);
+cursor:pointer;
+transition:0.3s;
+}
+
+.room-card:hover{
+transform:scale(1.05);
+}
+
+.room-card img{
+width:80px;
+margin-bottom:10px;
+}
+
+.room-card h2{
+margin:10px 0;
+color:#333;
+}
+
+.room-card p{
+color:#f39c12;
+font-weight:bold;
+}

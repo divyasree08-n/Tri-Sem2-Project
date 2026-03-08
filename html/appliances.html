@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Home Automation</title>
+    <link rel="stylesheet" href="../css/appliances.css">̥
+</head>
+<body>
+
+<h1>Smart Home Control Panel</h1>
+
+<div class="container">
+
+    <!-- AC -->
+    <div class="card">
+        <h2>Air Conditioner</h2>
+        <div class="status" id="acStatus">OFF</div>
+        <button onclick="toggleAC()">Toggle</button>
+    </div>
+
+    <!-- Fridge -->
+    <div class="card">
+        <h2>Fridge</h2>
+        <div class="status" id="fridgeStatus">OFF</div>
+        <button onclick="toggleFridge()">Toggle</button>
+    </div>
+
+    <!-- TV -->̥
+    <div class="card">
+        <h2>Television</h2>
+        <div class="status" id="tvStatus">OFF</div>
+        <button onclick="toggleTV()">Toggle</button>
+    </div>
+
+    <!-- Fan -->
+    <div class="card">
+        <h2>Fan</h2>
+        <div class="status" id="fanStatus">OFF</div>
+        <button onclick="toggleFan()">Toggle</button>
+    </div>
+
+    <!-- Curtains -->
+    <div class="card">
+        <h2>Curtains</h2>
+        <div class="status" id="curtainStatus">CLOSED</div>
+        <button onclick="toggleCurtains()">Toggle</button>
+    </div>
+
+</div>
+
+<script src="../java script/appliances.js"></script>
+</body>
+</html>
