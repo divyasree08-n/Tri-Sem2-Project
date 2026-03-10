@@ -1,0 +1,106 @@
+body{
+font-family: Arial;
+margin:0;
+background:#f5f7fa;
+}
+
+/* Navbar */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 80px;
+background:white;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo{
+color:#2bb3a3;
+}
+
+.nav-links{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#555;
+font-size:16px;
+}
+
+.nav-links .active{
+color:#ff4d6d;
+font-weight:bold;
+}
+
+/* About Section */
+
+.about{
+padding:80px;
+}
+
+.about-container{
+display:flex;
+align-items:center;
+justify-content:space-between;
+}
+
+.about-text{
+max-width:500px;
+}
+
+.about-text h1{
+font-size:40px;
+margin-bottom:20px;
+}
+
+.about-text p{
+margin-bottom:15px;
+color:#555;
+line-height:1.6;
+}
+
+.about-text button{
+padding:10px 20px;
+border:none;
+background:#2bb3a3;
+color:white;
+cursor:pointer;
+border-radius:5px;
+}
+
+.about-image img{
+width:350px;
+}
+
+/* Features */
+
+.features{
+text-align:center;
+padding:60px;
+}
+
+.features h2{
+margin-bottom:40px;
+}
+
+.feature-box{
+display:flex;
+justify-content:center;
+gap:30px;
+}
+
+.card{
+background:white;
+padding:25px;
+width:250px;
+border-radius:10px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.card h3{
+margin-bottom:10px;
+}
